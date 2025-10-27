@@ -5,28 +5,28 @@ const WeddingDetails = () => {
   const details = [
     {
       icon: Calendar,
-      title: "Date",
-      info: "September 6, 2026",
-      description: "Sunday",
+      title: "Data",
+      info: "6 Septembrie 2026",
+      description: "Duminică",
     },
 
     {
       icon: MapPin,
-      title: "Venue",
+      title: "Locație",
       info: "Roma Lake",
-      description: "Medias",
+      description: "Mediaș",
     },
     {
       icon: Church,
-      title: "Venue",
+      title: "Cununia Religioasă",
       info: "Catedrala",
-      description: "Medias",
+      description: "Mediaș",
     },
     {
       icon: Utensils,
-      title: "Reception",
-      info: "6:00 PM",
-      description: "Dinner & Dancing to follow",
+      title: "Recepție",
+      info: "18:00",
+      description: "Cină și dans",
     },
   ];
 
@@ -45,10 +45,10 @@ const WeddingDetails = () => {
           className="text-center mb-20"
         >
           <h2 className="text-5xl md:text-6xl font-serif font-light text-gray-800 mb-6 tracking-tight">
-            Wedding Details
+            Detalii Nuntă
           </h2>
           <p className="text-lg text-gray-600 font-light">
-            Everything you need to know about our special day
+            Tot ce trebuie să știți despre ziua noastră specială
           </p>
         </motion.div>
 

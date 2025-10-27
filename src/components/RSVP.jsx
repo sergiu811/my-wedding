@@ -28,23 +28,23 @@ const RSVP = () => {
 
   const validate = () => {
     const newErrors = {};
-    if (!formData.name.trim()) newErrors.name = "Name is required";
+    if (!formData.name.trim()) newErrors.name = "Numele este obligatoriu";
     if (!formData.email.trim()) {
-      newErrors.email = "Email is required";
+      newErrors.email = "Email-ul este obligatoriu";
     } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
-      newErrors.email = "Email is invalid";
+      newErrors.email = "Email-ul este invalid";
     }
     if (!formData.attending)
-      newErrors.attending = "Please let us know if you can attend";
+      newErrors.attending = "Vă rugăm să ne spuneți dacă veți participa";
     if (formData.attending === "yes") {
       if (!formData.accommodation)
-        newErrors.accommodation = "Please let us know about accommodation";
-      if (!formData.menuType) newErrors.menuType = "Please select a menu type";
+        newErrors.accommodation = "Vă rugăm să ne spuneți despre cazare";
+      if (!formData.menuType) newErrors.menuType = "Vă rugăm să selectați un tip de meniu";
       if (formData.plusOne && !formData.partnerName.trim()) {
-        newErrors.partnerName = "Partner name is required";
+        newErrors.partnerName = "Numele partenerului/ei este obligatoriu";
       }
       if (formData.plusOne && !formData.partnerMenuType) {
-        newErrors.partnerMenuType = "Please select partner menu type";
+        newErrors.partnerMenuType = "Vă rugăm să selectați meniul partenerului/ei";
       }
     }
     return newErrors;
@@ -93,13 +93,13 @@ const RSVP = () => {
           className="text-center mb-16"
         >
           <h2 className="text-5xl md:text-6xl font-serif font-light text-forest-800 mb-6 tracking-tight">
-            RSVP
+            Confirmă Prezența
           </h2>
           <p className="text-lg text-forest-600 font-light">
-            We can't wait to celebrate with you!
+            Vă rugăm să ne confirmați prezența
           </p>
           <p className="text-forest-500 mt-3 font-light text-sm">
-            Please respond by August 6, 2026
+            Vă rugăm să răspundeți până pe 6 August 2026
           </p>
         </motion.div>
 
@@ -125,7 +125,7 @@ const RSVP = () => {
                       className="mr-2 text-forest-500"
                       strokeWidth={1.5}
                     />
-                    Full Name *
+                    Nume Complet *
                   </label>
                   <input
                     type="text"
@@ -135,7 +135,7 @@ const RSVP = () => {
                     className={`w-full px-4 py-3 border rounded focus:outline-none transition-colors font-light ${
                       errors.name ? "border-red-400" : "border-beige-300"
                     }`}
-                    placeholder="John Doe"
+                    placeholder="Ion Popescu"
                   />
                   {errors.name && (
                     <p className="text-red-500 text-sm mt-1">{errors.name}</p>
@@ -150,7 +150,7 @@ const RSVP = () => {
                       className="mr-2 text-forest-500"
                       strokeWidth={1.5}
                     />
-                    Email Address *
+                    Adresă Email *
                   </label>
                   <input
                     type="email"
@@ -160,7 +160,7 @@ const RSVP = () => {
                     className={`w-full px-4 py-3 border rounded focus:outline-none transition-colors font-light ${
                       errors.email ? "border-red-400" : "border-beige-300"
                     }`}
-                    placeholder="john@example.com"
+                    placeholder="ion@exemplu.ro"
                   />
                   {errors.email && (
                     <p className="text-red-500 text-sm mt-1">{errors.email}</p>
@@ -170,7 +170,7 @@ const RSVP = () => {
                 {/* Attending */}
                 <div>
                   <label className="block text-forest-700 font-light mb-4">
-                    Will you be attending? *
+                    Veți participa? *
                   </label>
                   <div className="flex gap-4">
                     <label className="flex-1">
@@ -189,7 +189,7 @@ const RSVP = () => {
                             : "border-beige-300 hover:border-gold-400"
                         }`}
                       >
-                        <p>Joyfully Accept</p>
+                        <p>Accept cu Bucurie</p>
                       </div>
                     </label>
                     <label className="flex-1">
@@ -208,7 +208,7 @@ const RSVP = () => {
                             : "border-beige-300 hover:border-gold-400"
                         }`}
                       >
-                        <p>Regretfully Decline</p>
+                        <p>Regret, Nu Pot Participa</p>
                       </div>
                     </label>
                   </div>
@@ -242,7 +242,7 @@ const RSVP = () => {
                         className="w-5 h-5 text-forest-600 focus:ring-forest-500 border-classic-300"
                       />
                       <span className="ml-3 text-forest-700 font-light">
-                        I'm bringing a plus one
+                        Vin însoțit/ă
                       </span>
                     </label>
                   </motion.div>
@@ -261,7 +261,7 @@ const RSVP = () => {
                         className="mr-2 text-forest-500"
                         strokeWidth={1.5}
                       />
-                      Partner's Full Name *
+                      Numele Complet al Partenerului/ei *
                     </label>
                     <input
                       type="text"
@@ -273,7 +273,7 @@ const RSVP = () => {
                           ? "border-red-400"
                           : "border-classic-300"
                       }`}
-                      placeholder="Partner's name"
+                      placeholder="Numele partenerului/ei"
                     />
                     {errors.partnerName && (
                       <p className="text-red-500 text-sm mt-1">
@@ -291,7 +291,7 @@ const RSVP = () => {
                     exit={{ opacity: 0, height: 0 }}
                   >
                     <label className="block text-forest-700 font-light mb-4">
-                      Do you need accommodation? *
+                      Aveți nevoie de cazare? *
                     </label>
                     <div className="flex gap-4">
                       <label className="flex-1">
@@ -310,7 +310,7 @@ const RSVP = () => {
                               : "border-beige-300 hover:border-gold-400"
                           }`}
                         >
-                          <p>Yes, Please</p>
+                          <p>Da, Vă Rog</p>
                         </div>
                       </label>
                       <label className="flex-1">
@@ -329,7 +329,7 @@ const RSVP = () => {
                               : "border-beige-300 hover:border-gold-400"
                           }`}
                         >
-                          <p>No, Thank You</p>
+                          <p>Nu, Mulțumesc</p>
                         </div>
                       </label>
                     </div>
@@ -349,7 +349,7 @@ const RSVP = () => {
                     exit={{ opacity: 0, height: 0 }}
                   >
                     <label className="block text-forest-700 font-light mb-4">
-                      Your Menu Preference *
+                      Preferința Dumneavoastră de Meniu *
                     </label>
                     <div className="flex gap-4">
                       <label className="flex-1">
@@ -368,7 +368,7 @@ const RSVP = () => {
                               : "border-beige-300 hover:border-gold-400"
                           }`}
                         >
-                          <p>Classic Menu</p>
+                          <p>Meniu Clasic</p>
                         </div>
                       </label>
                       <label className="flex-1">
@@ -387,7 +387,7 @@ const RSVP = () => {
                               : "border-beige-300 hover:border-gold-400"
                           }`}
                         >
-                          <p>Vegan Menu</p>
+                          <p>Meniu Vegan</p>
                         </div>
                       </label>
                     </div>
@@ -407,7 +407,7 @@ const RSVP = () => {
                     exit={{ opacity: 0, height: 0 }}
                   >
                     <label className="block text-forest-700 font-light mb-4">
-                      Partner's Menu Preference *
+                      Preferința de Meniu a Partenerului/ei *
                     </label>
                     <div className="flex gap-4">
                       <label className="flex-1">
@@ -426,7 +426,7 @@ const RSVP = () => {
                               : "border-beige-300 hover:border-gold-400"
                           }`}
                         >
-                          <p>Classic Menu</p>
+                          <p>Meniu Clasic</p>
                         </div>
                       </label>
                       <label className="flex-1">
@@ -445,7 +445,7 @@ const RSVP = () => {
                               : "border-beige-300 hover:border-gold-400"
                           }`}
                         >
-                          <p>Vegan Menu</p>
+                          <p>Meniu Vegan</p>
                         </div>
                       </label>
                     </div>
@@ -465,7 +465,7 @@ const RSVP = () => {
                     exit={{ opacity: 0, height: 0 }}
                   >
                     <label className="block text-forest-700 font-light mb-3">
-                      Dietary Restrictions or Allergies
+                      Restricții Alimentare sau Alergii
                     </label>
                     <input
                       type="text"
@@ -473,7 +473,7 @@ const RSVP = () => {
                       value={formData.dietaryRestrictions}
                       onChange={handleChange}
                       className="w-full px-4 py-3 border rounded border-beige-300 focus:outline-none transition-colors font-light"
-                      placeholder="Please let us know if you have any dietary needs"
+                      placeholder="Vă rugăm să ne anunțați dacă aveți restricții alimentare"
                     />
                   </motion.div>
                 )}
@@ -481,7 +481,7 @@ const RSVP = () => {
                 {/* Message */}
                 <div>
                   <label className="block text-forest-700 font-light mb-3">
-                    Message to the Couple
+                    Mesaj pentru Miri
                   </label>
                   <textarea
                     name="message"
@@ -489,7 +489,7 @@ const RSVP = () => {
                     onChange={handleChange}
                     rows="4"
                     className="w-full px-4 py-3 border rounded border-beige-300 focus:outline-none transition-colors resize-none font-light"
-                    placeholder="Share your excitement or well wishes..."
+                    placeholder="Împărtășiți-ne gândurile și urările dumneavoastră..."
                   />
                 </div>
 
@@ -501,7 +501,7 @@ const RSVP = () => {
                   className="w-full bg-forest-600 text-white py-4 rounded-lg font-light text-lg hover:bg-forest-700 transition-colors flex items-center justify-center shadow-md hover:shadow-lg"
                 >
                   <Send size={20} className="mr-2" />
-                  Send RSVP
+                  Trimite Confirmarea
                 </motion.button>
               </form>
             </motion.div>
@@ -525,13 +525,13 @@ const RSVP = () => {
                 />
               </motion.div>
               <h3 className="text-3xl font-serif font-light text-forest-800 mb-6 tracking-tight">
-                Thank You!
+                Mulțumim!
               </h3>
               <p className="text-lg text-forest-600 mb-3 font-light">
-                Your RSVP has been received.
+                Confirmarea dumneavoastră a fost primită.
               </p>
               <p className="text-forest-500 font-light">
-                We're so excited to celebrate with you!
+                Suntem încântați să sărbătorim împreună cu voi!
               </p>
             </motion.div>
           )}

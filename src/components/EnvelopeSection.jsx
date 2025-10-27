@@ -27,7 +27,7 @@ export default function EnvelopeScene() {
             transition: "opacity 0.8s ease",
           }}
         >
-          Click to reveal!
+          Apasă pentru a dezvălui!
         </h1>
       </motion.div>
       <div
@@ -82,10 +82,10 @@ export default function EnvelopeScene() {
             S & M{" "}
           </div>
           <div className="words line2 text-2xl font-script text-forest-700 ">
-            You are invited!
+            Sunteți invitați!
           </div>
           <div className="words line3 text-2xl font-script text-forest-700 ">
-            September 6th, 2026
+            6 Septembrie 2026
           </div>
         </div>
       </div>

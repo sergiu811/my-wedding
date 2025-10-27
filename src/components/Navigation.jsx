@@ -15,11 +15,11 @@ const Navigation = () => {
   }, []);
 
   const navItems = [
-    { name: "Home", href: "#home" },
-    { name: "Our Story", href: "#story" },
-    { name: "Details", href: "#details" },
-    { name: "Gallery", href: "#gallery" },
-    { name: "RSVP", href: "#rsvp" },
+    { name: "Acasă", href: "#home" },
+    { name: "Povestea Noastră", href: "#story" },
+    { name: "Detalii", href: "#details" },
+    { name: "Galerie", href: "#gallery" },
+    { name: "Confirmă", href: "#rsvp" },
     { name: "Contact", href: "#contact" },
   ];
 

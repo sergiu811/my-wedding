@@ -37,7 +37,7 @@ const Hero = ({ opacity }) => {
             className="text-xl md:text-2xl font-serif text-forest-600 tracking-wide uppercase"
             style={{ letterSpacing: "0.2em" }}
           >
-            We're getting married
+            Se Căsătoresc
           </p>
         </motion.div>
 
@@ -46,8 +46,8 @@ const Hero = ({ opacity }) => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1 }}
         >
-          <p className="text-lg md:text-xl text-forest-700 font-light tracking-wide">
-            6 September, 2026
+          <p className="text-xl md:text-2xl font-serif font-light text-forest-600 mb-8">
+            6 Septembrie 2026
           </p>
           <p className="text-base md:text-lg text-forest-500 mt-2 font-light">
             Roma Lake, Medias

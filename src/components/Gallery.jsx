@@ -8,37 +8,37 @@ const Gallery = () => {
   const images = [
     {
       id: 1,
-      caption: "First Date",
+      caption: "Prima Întâlnire",
       color: "from-green-200 to-green-300",
       rotation: -3,
     },
     {
       id: 2,
-      caption: "Adventure Time",
+      caption: "Aventuri",
       color: "from-green-100 to-green-200",
       rotation: 2,
     },
     {
       id: 3,
-      caption: "Sunset Moments",
+      caption: "Apusuri",
       color: "from-green-300 to-green-400",
       rotation: -2,
     },
     {
       id: 4,
-      caption: "Cozy Evenings",
+      caption: "Seri Liniștite",
       color: "from-green-50 to-green-100",
       rotation: 4,
     },
     {
       id: 5,
-      caption: "The Proposal",
+      caption: "Cererea",
       color: "from-green-200 to-green-300",
       rotation: -1,
     },
     {
       id: 6,
-      caption: "Celebrating Love",
+      caption: "Sărbătorind Iubirea",
       color: "from-green-100 to-green-200",
       rotation: 3,
     },
@@ -59,10 +59,10 @@ const Gallery = () => {
           className="text-center mb-4"
         >
           <h2 className="text-5xl md:text-6xl font-serif font-light text-gray-800 mb-6 tracking-tight">
-            Our Memories
+            Amintirile Noastre
           </h2>
           <p className="text-lg text-gray-600 font-light">
-            Moments we've cherished together
+            Momente prețioase împreună
           </p>
         </motion.div>
 

@@ -32,10 +32,10 @@ const Countdown = () => {
   }, []);
 
   const timeUnits = [
-    { label: "Days", value: timeLeft.days },
-    { label: "Hours", value: timeLeft.hours },
-    { label: "Minutes", value: timeLeft.minutes },
-    { label: "Seconds", value: timeLeft.seconds },
+    { label: "Zile", value: timeLeft.days },
+    { label: "Ore", value: timeLeft.hours },
+    { label: "Minute", value: timeLeft.minutes },
+    { label: "Secunde", value: timeLeft.seconds },
   ];
 
   return (
@@ -72,10 +72,10 @@ const Countdown = () => {
             strokeWidth={1.5}
           />
           <h2 className="text-4xl md:text-5xl font-serif font-light text-forest-800 mb-4 tracking-tight">
-            Counting Down
+            Numărătoarea Inversă
           </h2>
           <p className="text-lg text-forest-600 font-light italic">
-            Until we say “I do”
+            Până când spunem "Da"
           </p>
         </motion.div>
 

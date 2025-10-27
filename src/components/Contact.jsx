@@ -17,10 +17,10 @@ const Contact = () => {
           className="text-center mb-16"
         >
           <h2 className="text-5xl md:text-6xl font-serif font-light  mb-6 tracking-tight">
-            Get In Touch
+            Contactați-ne
           </h2>
           <p className="text-lg text-forest-600 font-light">
-            Have questions? We'd love to hear from you
+            Aveți întrebări? Ne-ar plăcea să auzim de la voi
           </p>
         </motion.div>
 
@@ -36,7 +36,7 @@ const Contact = () => {
               className="text-sm font-sans uppercase tracking-widest mb-3"
               style={{ letterSpacing: "0.15em" }}
             >
-              Call Us
+              Sunați-ne
             </h3>
             <a
               href="tel:+15551234567"
@@ -52,7 +52,7 @@ const Contact = () => {
           className="mt-12 text-center mb-20"
         >
           <p className="font-light text-lg">
-            "We can't wait to celebrate this special day with all of you!"
+            "Abia așteptăm să sărbătorim această zi specială cu voi toți!"
           </p>
           <p className="text-xl font-script  mt-4 tracking-tight">
             - Sergiu & Maria
